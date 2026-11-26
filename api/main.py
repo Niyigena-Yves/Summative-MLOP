@@ -15,6 +15,8 @@ from src.model import MODEL_PATH, load_metadata
 from src.prediction import get_predictor
 from src.preprocessing import CLASS_NAMES, InvalidImageError, save_upload
 
+import utils.transport
+import utils.session
 STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 START_TIME = time.time()
 STATS = {"requests": 0, "predictions": 0, "errors": 0, "latency_sum_ms": 0.0}
