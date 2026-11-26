@@ -8,3 +8,5 @@ data/uploads/
 data/*.db
 models/archive/
 locust/results/*.html
+config.bat
+node_modules
